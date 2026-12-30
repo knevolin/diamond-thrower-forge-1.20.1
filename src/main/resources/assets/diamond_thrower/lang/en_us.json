@@ -1,0 +1,6 @@
+{
+	"entity.diamond_thrower.diamond_thrower": "Diamond Thrower",
+	"item.diamond_thrower.diamond_thrower_spawn_egg": "Diamond Thrower Spawn Egg",
+	"commands.diamond_thrower.spawn.success": "Spawned a Diamond Thrower at %s, %s, %s. Next regular attempt in %s ticks",
+	"commands.diamond_thrower.spawn.failure": "No safe place found or there are no players in the Overworld"
+}

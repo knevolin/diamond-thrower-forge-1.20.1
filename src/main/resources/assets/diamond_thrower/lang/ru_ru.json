@@ -1,0 +1,6 @@
+{
+	"entity.diamond_thrower.diamond_thrower": "Метатель алмазов",
+	"item.diamond_thrower.diamond_thrower_spawn_egg": "Яйцо призыва метателя алмазов",
+	"commands.diamond_thrower.spawn.success": "Метатель алмазов появился: %s, %s, %s. До следующей обычной попытки тиков: %s",
+	"commands.diamond_thrower.spawn.failure": "Не нашлось безопасного места или в Верхнем мире нет игроков"
+}

@@ -1,0 +1,6 @@
+{
+	"parent": "minecraft:item/generated",
+	"textures": {
+		"layer0": "diamond_thrower:item/diamond_thrower_spawn_egg"
+	}
+}
